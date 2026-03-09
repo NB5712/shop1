@@ -1,0 +1,23 @@
+[
+  {
+    "id" : 4,
+    "title" : "루밍 터치 테이블램프",
+    "imgUrl" : "img/casamia/imgi_18_MS.jpg",
+    "content" : "까사미아",
+    "price" : 210000
+  },
+  {
+    "id" : 5,
+    "title" : "뉴트리 플로어램프",
+    "imgUrl" : "img/casamia/imgi_19_MS.jpg",
+    "content" : "까사미아",
+    "price" : 169000
+  },
+  {
+     "id" : 6,
+    "title" : "루이스 플로어램프",
+    "imgUrl" : "img/casamia/imgi_20_MS.jpg",
+    "content" : "까사미아",
+    "price" : 169000
+  }
+]

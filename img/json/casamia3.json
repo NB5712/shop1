@@ -1,0 +1,23 @@
+[
+  {
+    "id" : 7,
+    "title" : "라파엘 네추럴 테이블램프_다크브라운",
+    "imgUrl" : "img/casamia/imgi_21_MS.jpg",
+    "content" : "까사미아",
+    "price" : 295000
+  },
+  {
+    "id" : 8,
+    "title" : "글로우 LED 테이블램프",
+    "imgUrl" : "img/casamia/imgi_22_MS.jpg",
+    "content" : "까사미아",
+    "price" : 53100
+  },
+  {
+     "id" : 9,
+    "title" : "루나골드 플로어램프",
+    "imgUrl" : "img/casamia/imgi_23_MS.jpg",
+    "content" : "까사미아",
+    "price" : 410000
+  }
+]
